@@ -1,0 +1,135 @@
+{
+  "validation_sha256": "0d46da8827ebf0390aa0cf74a435003da5512b95aa16bf7a3335ab4b8fa7c861",
+  "training": {
+    "python": "3.14.3",
+    "regex": "2026.9.29",
+    "size": 1024,
+    "training_sha256": "17b71e4b0d6e7d1a864ca506078b4d9dd1e1c96da6b565326e5dcfbce2ba29d2",
+    "models": {
+      "raw": {
+        "seconds": 76.28277119999984,
+        "sha256": "9731ea98f031326c00c3cf61eb8a75d16f29983d6d02abb474a287f634508f78",
+        "merges": 763
+      },
+      "balanced": {
+        "seconds": 72.14090649999889,
+        "sha256": "928bc1fa2c77a0ba7c755be9c03c614bad4a834e6de7fba2f51f83ceaa1a1000",
+        "merges": 763
+      }
+    }
+  },
+  "languages": {
+    "en": {
+      "sentences": 5067,
+      "raw": 236795,
+      "balanced": 230245,
+      "change_percent": -2.7661057032454233,
+      "fewer": 3419,
+      "tied": 1648,
+      "more": 0,
+      "paired_95_percent_interval": [
+        -2.8305515985568395,
+        -2.7014486510716718
+      ],
+      "by_source": {
+        "massive": {
+          "sentences": 1977,
+          "raw": 39523,
+          "balanced": 38188,
+          "change_percent": -3.3777800268198264,
+          "fewer": 1002,
+          "tied": 975,
+          "more": 0
+        },
+        "daily": {
+          "sentences": 231,
+          "raw": 10905,
+          "balanced": 10644,
+          "change_percent": -2.393397524071527,
+          "fewer": 139,
+          "tied": 92,
+          "more": 0
+        },
+        "wiki": {
+          "sentences": 2859,
+          "raw": 186367,
+          "balanced": 181413,
+          "change_percent": -2.658195925244276,
+          "fewer": 2278,
+          "tied": 581,
+          "more": 0
+        }
+      },
+      "round_trips": 10134,
+      "raw_per_sentence": 46.732780738109334,
+      "raw_bytes_per_token": 1.6750058067104459,
+      "balanced_per_sentence": 45.44010262482731,
+      "balanced_bytes_per_token": 1.7226563008968707
+    },
+    "te": {
+      "sentences": 5067,
+      "raw": 234270,
+      "balanced": 242327,
+      "change_percent": 3.439194092286678,
+      "fewer": 12,
+      "tied": 1329,
+      "more": 3726,
+      "paired_95_percent_interval": [
+        3.3634583463771324,
+        3.5155543798605815
+      ],
+      "by_source": {
+        "massive": {
+          "sentences": 1977,
+          "raw": 42833,
+          "balanced": 44752,
+          "change_percent": 4.480190507319123,
+          "fewer": 8,
+          "tied": 797,
+          "more": 1172
+        },
+        "daily": {
+          "sentences": 231,
+          "raw": 11484,
+          "balanced": 11800,
+          "change_percent": 2.7516544757924066,
+          "fewer": 1,
+          "tied": 65,
+          "more": 165
+        },
+        "wiki": {
+          "sentences": 2859,
+          "raw": 179953,
+          "balanced": 185775,
+          "change_percent": 3.235289214405984,
+          "fewer": 3,
+          "tied": 467,
+          "more": 2389
+        }
+      },
+      "round_trips": 10134,
+      "raw_per_sentence": 46.234458259325045,
+      "raw_bytes_per_token": 4.632411320271482,
+      "balanced_per_sentence": 47.824551016380504,
+      "balanced_bytes_per_token": 4.478390769497414
+    }
+  },
+  "learned_vocabulary": {
+    "raw": {
+      "partial_utf8": 26,
+      "telugu_script": 442,
+      "latin_script": 286,
+      "other": 9
+    },
+    "balanced": {
+      "partial_utf8": 25,
+      "telugu_script": 371,
+      "latin_script": 356,
+      "other": 11
+    }
+  },
+  "distinct_ids_used": {
+    "raw": 912,
+    "balanced": 913
+  }
+}
